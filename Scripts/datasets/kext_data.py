@@ -458,8 +458,8 @@ kexts = [
         description="Uploads firmware to enable Realtek Bluetooth support",
         category="Bluetooth",
         github_repo={
-            "owner": "thegwchr",
-            "repo": "RealtekBluetoothFirmware"
+            "owner": "ikjjnhhb",
+            "repo": "RealtekBluetoothFirmwareKext"
         }
     ),
     KextInfo(
